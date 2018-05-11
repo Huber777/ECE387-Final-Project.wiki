@@ -15,4 +15,9 @@
       * 1 Breadboard
       * Wires
  *  Circuit
-
+![](https://github.com/Huber777/ECE387-Final-Project/blob/master/Final%20Circuit.png)
+ *  Design
+      * Force Sensor Module
+        * To develop the force sensor module, there are one input and two outputs. The input is the force sensor that when it senses the force on it, it will send a force value back into the Arduino board. There is a threshold value which is found to be 50 between the sensor pressed or not. Once the Arduino get the force value larger than a constant 50, it will call two outputs to work. The stepper motor will start to work with a LED indicator light up, rotate in a certain degree which can be adjust due to pets’ appetite. At the same time, the program in the Arduino board would count the times that pet have, then you can get the feed quantity displaying on the LCD screen, the other output.
+      * Countdown Timer Module
+        * 
