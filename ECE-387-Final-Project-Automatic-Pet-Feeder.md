@@ -1,4 +1,5 @@
-* Introduction
+### By Yuhan Hu
+*  Introduction
       * This final project is designed to enhance the midterm project, the simple automatic pet feeder. In the midterm project, the pet feeder has the capability to scroll out the pet food using 3D printed auger once the pressure sensor is pressed. At the same time, the LED will light up and the quantity of pet food will display on the LCD screen. In this final project, the goal is to make enhancement based on the pressure determined pet feeder. The pet feeder upgrade with a countdown timer module. At the same time, the impractical pet feeder which have to connect to the computer to get power supply was also build up with battery. 
  * Inpiration
       * As the same as the midterm pet feeder, the new idea of countdown timer function is also inspired by my friends. People who in college or workplace have to study or work. The pet will be left at home. In this way, people usually can only feed their pet in morning and evening. It’s a great idea to have a countdown timer on the pet feeder if the pet owner do not want their pet eat too much using pressure determined pet feeder.
