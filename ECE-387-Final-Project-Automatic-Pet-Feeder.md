@@ -36,6 +36,6 @@
  *  Conclusion
       * The Arduino based automatic pet feeder is mean to bring convenience to people who have pet. With this automatic pet feeder, the pet owner do not have to worry about there is no food for pets when they are not at home. Basically this pet feeder has two module that are determined by force and countdown timer separately. A lot of people want to keep a pet at home, but they have uncertainty about if they can take care the pet well. With this Arduino based automatic pet feeder, their scruple can be solved. 
  *  Reference
-      * (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from 
+      * (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/
       * Arduino Lesson 16. Stepper Motors. (n.d.). Retrieved March 16, 2018, from https://learn.adafruit.com/adafruit-arduino-lesson-16-stepper-motors/arduino-code
       * Tutorial45. “Arduino Projects: Building an Arduino Countdown Timer.” Tutorial45, Tutorial45, 21 Oct. 2017, tutorial45.com/building-an-arduino-countdown-timer/.
