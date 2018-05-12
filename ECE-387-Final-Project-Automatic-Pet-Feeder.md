@@ -39,3 +39,4 @@
       * (2017, October 09). Automatic Arduino Powered Pet Feeder. Retrieved March 16, 2018, from https://www.instructables.com/id/Automatic-Arduino-Powered-Pet-Feeder/
       * Arduino Lesson 16. Stepper Motors. (n.d.). Retrieved March 16, 2018, from https://learn.adafruit.com/adafruit-arduino-lesson-16-stepper-motors/arduino-code
       * Tutorial45. “Arduino Projects: Building an Arduino Countdown Timer.” Tutorial45, Tutorial45, 21 Oct. 2017, from tutorial45.com/building-an-arduino-countdown-timer/.
+      * “Arduino Line Follower Robot Code and Circuit Diagram.” PIC Microcontroller PICF877A ADC Tutorial Using MPLAB and XC8, circuitdigest.com/microcontroller-projects/line-follower-robot-using-arduino.
