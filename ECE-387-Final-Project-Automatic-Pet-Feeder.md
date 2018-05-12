@@ -24,6 +24,8 @@
       * Module switch
         * There are two pushbutton to choose the module.
 ![](https://github.com/Huber777/ECE387-Final-Project/blob/master/Block%20Diagram.png) 
+ *  Demo
+      * https://youtu.be/5DFkB5JPIM4
  *  Known Issue
       *  Fixed Issue
          * In the countdown timer module, 
