@@ -30,4 +30,4 @@
       * Unfixed Issue
          * The 9 volts battery sometimes may not supply the power to rotate the 3D printed auger when the pet feeder is full of pet food. 
  *  Future Enhancement
-      * 
+      * The power supply issue can be fixed by using a higher power motor or higher power battery. 
