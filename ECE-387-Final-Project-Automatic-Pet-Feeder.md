@@ -31,3 +31,5 @@
          * The 9 volts battery sometimes may not supply the power to rotate the 3D printed auger when the pet feeder is full of pet food. 
  *  Future Enhancement
       * The power supply issue can be fixed by using a higher power motor or higher power battery. 
+ *  Conclusion
+      * The Arduino based automatic pet feeder is mean to bring convenience to people who have pet. With this automatic pet feeder, the pet owner do not have to worry about there is no food for pets when they are not at home. Basically this pet feeder has two module that are determined by force and countdown timer separately. A lot of people want to keep a pet at home, but they have uncertainty about if they can take care the pet well. With this Arduino based automatic pet feeder, their scruple can be solved. 
