@@ -29,7 +29,7 @@
       * [Demo Video](https://www.youtube.com/watch?v=5DFkB5JPIM4)
  *  Known Issue
       *  Fixed Issue
-         * In the countdown timer module, 
+         * At the beginning, the countdown module was not working. Because the Arduino runs the code too fast than 1 second. To fix this issue, a delay was added in the countdown code. Thus, The countdown module can count the time in regular speed.
       * Unfixed Issue
          * The 9 volts battery sometimes may not supply the power to rotate the 3D printed auger when the pet feeder is full of pet food. 
  *  Future Enhancement
