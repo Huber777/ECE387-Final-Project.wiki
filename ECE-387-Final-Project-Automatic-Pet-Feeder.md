@@ -23,7 +23,7 @@
       * Countdown Timer Module
         * To develop the countdown timer based on Arduino, there are 4 pushbutton were set up to input the initial time to countdown. 3 of the pushbutton are in charge of the hour, minute, and second separately. There is one more pushbutton for start counting. 
       * Module switch
-        * There are two pushbutton to choose the module.
+        * There are two pushbuttons to choose the module.
 ![](https://github.com/Huber777/ECE387-Final-Project/blob/master/Block%20Diagram.png) 
  *  Demo Video
       * [Demo Video](https://www.youtube.com/watch?v=5DFkB5JPIM4)
